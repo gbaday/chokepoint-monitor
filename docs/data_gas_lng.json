@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:07:31",
+  "generated_at": "2027-01-02T02:49:34",
   "sector": "gas_lng",
   "spreads": {
     "jkm_hh_latest": 17.89599919319153,
@@ -4784,24 +4784,24 @@
       "bucket": "core",
       "what_it_does": "Expand Energy: large US gas producer; cheap producer exposure to higher HH with lower oil beta.",
       "scores": {
-        "sweet_spot": 0.5340725273080116,
-        "spread": -0.02189464603836325,
-        "spread_ttf": -0.09464150460891177,
-        "spread_jkm": 0.051967557027924306,
+        "sweet_spot": 0.5340724182444149,
+        "spread": -0.021895138787970142,
+        "spread_ttf": -0.09464187541198414,
+        "spread_jkm": 0.05196696931580944,
         "value": 1.8093649752989407,
         "growth": -0.8918005561109403,
-        "reset": 0.8700103757409504,
+        "reset": 0.8700103231725743,
         "room_to_run": null,
         "setup": null,
         "quality": 0.7834983096847923
       },
       "betas": {
-        "jkm_hh_beta": 0.003547566063102886,
-        "jkm_hh_t": 0.11259201612492171,
-        "ttf_hh_beta": 0.007468895491505569,
-        "ttf_hh_t": 0.1978790945257775,
-        "brent_beta": 0.19908350181763718,
-        "r_squared": 0.14860210500092663,
+        "jkm_hh_beta": 0.0035475509098047645,
+        "jkm_hh_t": 0.1125915752941515,
+        "ttf_hh_beta": 0.007468791322143209,
+        "ttf_hh_t": 0.19787640516601301,
+        "brent_beta": 0.1990836160619385,
+        "r_squared": 0.14860221697206044,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -5187,10 +5187,10 @@
         "from_1y_hi": -0.26056524779249435
       },
       "returns": {
-        "mar_run": 0.051891992188512814,
+        "mar_run": 0.05189176862362466,
         "apr_sell": -0.09044610367915284,
         "ytd": null,
-        "rsi_14": 46.15773261136487
+        "rsi_14": 46.157732613565976
       },
       "crowding": {
         "si_pct_float": null,
@@ -5208,24 +5208,24 @@
       "bucket": "core",
       "what_it_does": "EQT: largest US gas producer; Appalachia scale operator, high leverage to HH price.",
       "scores": {
-        "sweet_spot": 0.5101094855150381,
-        "spread": 0.054374464806612684,
-        "spread_ttf": -0.04669306416397524,
-        "spread_jkm": 0.1526720809900951,
+        "sweet_spot": 0.5101093786287684,
+        "spread": 0.054373987944239976,
+        "spread_ttf": -0.04669315718991723,
+        "spread_jkm": 0.15267123990798012,
         "value": 1.5934971628746626,
         "growth": -0.8950507648712107,
-        "reset": 1.0009779833277948,
+        "reset": 1.000977925758819,
         "room_to_run": null,
         "setup": null,
         "quality": 0.8243264415944672
       },
       "betas": {
-        "jkm_hh_beta": 0.003315281819546923,
-        "jkm_hh_t": 0.09650693240603077,
-        "ttf_hh_beta": 0.040102452288709164,
-        "ttf_hh_t": 0.9744855813162095,
-        "brent_beta": 0.1409569491966271,
-        "r_squared": 0.10118220330793937,
+        "jkm_hh_beta": 0.0033152115884668137,
+        "jkm_hh_t": 0.09650488683994497,
+        "ttf_hh_beta": 0.040102505044376194,
+        "ttf_hh_t": 0.9744868515716897,
+        "brent_beta": 0.14095684398043784,
+        "r_squared": 0.10118212708619523,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -5611,10 +5611,10 @@
         "from_1y_hi": -0.30209451124557474
       },
       "returns": {
-        "mar_run": 0.09587943318794845,
+        "mar_run": 0.09587936474866976,
         "apr_sell": -0.035685051845804394,
         "ytd": null,
-        "rsi_14": 41.59228313031643
+        "rsi_14": 41.59228313026068
       },
       "crowding": {
         "si_pct_float": null,
@@ -5632,24 +5632,24 @@
       "bucket": "core",
       "what_it_does": "Antero Midstream: Appalachia gathering/processing MLP; tied to AR volumes, high yield.",
       "scores": {
-        "sweet_spot": 0.4454267283650927,
-        "spread": -0.24976322450298818,
-        "spread_ttf": -0.31205057863346963,
-        "spread_jkm": -0.1747525754994436,
+        "sweet_spot": 0.4454267222015904,
+        "spread": -0.2497632658194645,
+        "spread_ttf": -0.3120509376115296,
+        "spread_jkm": -0.1747522755736599,
         "value": null,
         "growth": 3.2586441089731877,
-        "reset": -0.7817472426447364,
+        "reset": -0.7817472321457715,
         "room_to_run": null,
         "setup": null,
         "quality": 1.4360152131206554
       },
       "betas": {
-        "jkm_hh_beta": 0.0003399022810819906,
-        "jkm_hh_t": 0.012013844464610852,
-        "ttf_hh_beta": 0.0037209785408005847,
-        "ttf_hh_t": 0.10978715195859638,
-        "brent_beta": 0.14517468631563907,
-        "r_squared": 0.10059426255111303,
+        "jkm_hh_beta": 0.00033994177917743597,
+        "jkm_hh_t": 0.012015237579412327,
+        "ttf_hh_beta": 0.003720937738388271,
+        "ttf_hh_t": 0.10978592117607511,
+        "brent_beta": 0.14517463103723732,
+        "r_squared": 0.10059412121032851,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -6035,10 +6035,10 @@
         "from_1y_hi": -0.07866443579440707
       },
       "returns": {
-        "mar_run": 0.01222187617462267,
-        "apr_sell": -0.052328036592048655,
+        "mar_run": 0.012221789209318379,
+        "apr_sell": -0.05232820659820525,
         "ytd": null,
-        "rsi_14": 52.36969090003525
+        "rsi_14": 52.36969090000989
       },
       "crowding": {
         "si_pct_float": null,
@@ -6056,24 +6056,24 @@
       "bucket": "core",
       "what_it_does": "Range Resources: low-leverage Appalachia gas producer; cleaner balance sheet, lower LNG-spread directness.",
       "scores": {
-        "sweet_spot": 0.3874818167449035,
-        "spread": 0.44753154697804437,
-        "spread_ttf": 0.38868198556825495,
-        "spread_jkm": 0.48358321310709096,
+        "sweet_spot": 0.3874821036399629,
+        "spread": 0.4475330010452467,
+        "spread_ttf": 0.38868221805354786,
+        "spread_jkm": 0.4835857762027096,
         "value": 1.2678214428829304,
         "growth": -0.4181987081858049,
-        "reset": 0.006344080607882464,
+        "reset": 0.006344061015977063,
         "room_to_run": null,
         "setup": null,
         "quality": 1.649030767710636
       },
       "betas": {
-        "jkm_hh_beta": -0.003733465038133382,
-        "jkm_hh_t": -0.08418285820247826,
-        "ttf_hh_beta": 0.08792845085012363,
-        "ttf_hh_t": 1.6550359336777969,
-        "brent_beta": 0.1715451291265044,
-        "r_squared": 0.12311631090900954,
+        "jkm_hh_beta": -0.0037332911903853547,
+        "jkm_hh_t": -0.08417892298959834,
+        "ttf_hh_beta": 0.0879281749031472,
+        "ttf_hh_t": 1.65503043959734,
+        "brent_beta": 0.17154559008458814,
+        "r_squared": 0.12311642170391246,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -6459,10 +6459,10 @@
         "from_1y_hi": -0.17743641773048158
       },
       "returns": {
-        "mar_run": 0.14043435480176658,
-        "apr_sell": -0.02620684088023062,
+        "mar_run": 0.14043424993894527,
+        "apr_sell": -0.026206926884767112,
         "ytd": null,
-        "rsi_14": 44.06125301488505
+        "rsi_14": 44.0612530540906
       },
       "crowding": {
         "si_pct_float": null,
@@ -6480,24 +6480,24 @@
       "bucket": "core",
       "what_it_does": "Antero Resources: Appalachia gas/NGL producer; liquids-rich with LNG export upside.",
       "scores": {
-        "sweet_spot": 0.278295628895462,
-        "spread": 0.5380491466674613,
-        "spread_ttf": 0.7144747251770257,
-        "spread_jkm": 0.33421457725111825,
+        "sweet_spot": 0.2782956919978937,
+        "spread": 0.5380495143041881,
+        "spread_ttf": 0.714475027785497,
+        "spread_jkm": 0.3342149449238404,
         "value": null,
         "growth": -0.004957880094265243,
-        "reset": 0.8583868779041138,
+        "reset": 0.8583868257795456,
         "room_to_run": null,
         "setup": null,
         "quality": 0.2652060377153113
       },
       "betas": {
-        "jkm_hh_beta": -0.03148212151293759,
-        "jkm_hh_t": -0.8539072580658952,
-        "ttf_hh_beta": 0.09726885646304112,
-        "ttf_hh_t": 2.2023531095022855,
-        "brent_beta": 0.2742199797665734,
-        "r_squared": 0.27921081406825143,
+        "jkm_hh_beta": -0.031482121512937736,
+        "jkm_hh_t": -0.853907258065899,
+        "ttf_hh_beta": 0.09726885646304104,
+        "ttf_hh_t": 2.202353109502283,
+        "brent_beta": 0.2742199797665735,
+        "r_squared": 0.2792108140682512,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -6904,24 +6904,24 @@
       "bucket": "core",
       "what_it_does": "Venture Global: LNG exporter/developer; maximum LNG torque with high leverage/legal-contract overhang.",
       "scores": {
-        "sweet_spot": 0.2318539101989766,
-        "spread": 2.821894949293544,
-        "spread_ttf": 3.1727830096180485,
-        "spread_jkm": 2.3272555356138143,
+        "sweet_spot": 0.23185385018864585,
+        "spread": 2.8218944536893833,
+        "spread_ttf": 3.1727830541001567,
+        "spread_jkm": 2.327254282528875,
         "value": -1.4922973160383368,
         "growth": -1.3974401761015995,
-        "reset": 1.9732607518604433,
+        "reset": 1.9732609474129499,
         "room_to_run": null,
         "setup": null,
         "quality": 0.36501998836892074
       },
       "betas": {
-        "jkm_hh_beta": -0.05027798870698329,
-        "jkm_hh_t": -0.8790277140097438,
-        "ttf_hh_beta": 0.2715114406148572,
-        "ttf_hh_t": 3.962590858623649,
-        "brent_beta": 0.6409680091801575,
-        "r_squared": 0.49935500103930086,
+        "jkm_hh_beta": -0.05027810505377301,
+        "jkm_hh_t": -0.8790297015182632,
+        "ttf_hh_beta": 0.2715113096944508,
+        "ttf_hh_t": 3.962588737724132,
+        "brent_beta": 0.6409681184252798,
+        "r_squared": 0.4993549307642051,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -7142,7 +7142,7 @@
             0.01213,
             0.05112,
             -0.02736,
-            0.00313,
+            0.00312,
             -0.02882,
             0.06576,
             -0.04063,
@@ -7304,13 +7304,13 @@
         "roic": 0.07776,
         "roe": 0.46306,
         "price_sales": 1.580894,
-        "from_1y_hi": -0.33654116185389127
+        "from_1y_hi": -0.33654123460710716
       },
       "returns": {
-        "mar_run": 0.5425412699296044,
+        "mar_run": 0.5425414390807919,
         "apr_sell": -0.1893733460630851,
         "ytd": null,
-        "rsi_14": 49.26264546604861
+        "rsi_14": 49.26264546747745
       },
       "crowding": {
         "si_pct_float": null,
@@ -7382,24 +7382,24 @@
       "bucket": "small/levered",
       "what_it_does": "Vistra: power generator; gas-fired capacity beneficiary of power demand surge, less direct LNG linkage.",
       "scores": {
-        "sweet_spot": -0.040025943444319145,
-        "spread": -2.091105382571504,
-        "spread_ttf": -1.504980952778007,
-        "spread_jkm": -2.570705921804049,
+        "sweet_spot": -0.04002594913457799,
+        "spread": -2.0911053564287028,
+        "spread_ttf": -1.504980098839852,
+        "spread_jkm": -2.5707065449841413,
         "value": 0.40589695012276267,
         "growth": 0.35906550105603485,
-        "reset": 0.9230647391097296,
+        "reset": 0.9230646845156341,
         "room_to_run": null,
         "setup": null,
         "quality": -0.2111577445000741
       },
       "betas": {
-        "jkm_hh_beta": -0.0842451095911069,
-        "jkm_hh_t": -1.313812982222522,
-        "ttf_hh_beta": -0.08036248971166604,
-        "ttf_hh_t": -1.0461854124860146,
-        "brent_beta": 0.053056689809406365,
-        "r_squared": 0.027026496349495055,
+        "jkm_hh_beta": -0.08424516047950648,
+        "jkm_hh_t": -1.313813813772145,
+        "ttf_hh_beta": -0.08036220999629191,
+        "ttf_hh_t": -1.0461818012693054,
+        "brent_beta": 0.0530564713242172,
+        "r_squared": 0.027026442043272758,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -7786,9 +7786,9 @@
       },
       "returns": {
         "mar_run": -0.06203932578554938,
-        "apr_sell": 0.06748496798949155,
+        "apr_sell": 0.06748506755406591,
         "ytd": null,
-        "rsi_14": 51.16794079556331
+        "rsi_14": 51.16794079568755
       },
       "crowding": {
         "si_pct_float": null,
@@ -7806,24 +7806,24 @@
       "bucket": "core",
       "what_it_does": "Energy Transfer: diversified midstream MLP; Permian gas takeaway, intrastate pipes, NGL, fractionation, exports.",
       "scores": {
-        "sweet_spot": -0.0896270259546465,
-        "spread": -0.1328211747504914,
-        "spread_ttf": -0.17277658753135045,
-        "spread_jkm": -0.08609966189585254,
+        "sweet_spot": -0.08962721845269286,
+        "spread": -0.1328221437030761,
+        "spread_ttf": -0.17277640456915494,
+        "spread_jkm": -0.08610172198264605,
         "value": 0.10479539342278055,
         "growth": 0.20351979610023063,
-        "reset": -0.6760268412571425,
+        "reset": -0.6760268347947896,
         "room_to_run": null,
         "setup": null,
         "quality": -1.9869967376122164
       },
       "betas": {
-        "jkm_hh_beta": -0.004732214315017986,
-        "jkm_hh_t": -0.22220122310233084,
-        "ttf_hh_beta": 0.03162846294411911,
-        "ttf_hh_t": 1.239728412793962,
-        "brent_beta": 0.12947271911550273,
-        "r_squared": 0.18245457754140337,
+        "jkm_hh_beta": -0.004732372136747353,
+        "jkm_hh_t": -0.22220864492296732,
+        "ttf_hh_beta": 0.03162852270581891,
+        "ttf_hh_t": 1.2397308182827973,
+        "brent_beta": 0.12947277325109424,
+        "r_squared": 0.1824547160414216,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -8209,10 +8209,10 @@
         "from_1y_hi": -0.09191444029012052
       },
       "returns": {
-        "mar_run": 0.029842758555125748,
+        "mar_run": 0.029842863718577473,
         "apr_sell": 0.003154444540545809,
         "ytd": null,
-        "rsi_14": 53.5301030499273
+        "rsi_14": 53.53010304985702
       },
       "crowding": {
         "si_pct_float": null,
@@ -8230,23 +8230,23 @@
       "bucket": "core",
       "what_it_does": "Cheniere: operating LNG exporter; contracted liquefaction fees plus spot/marketing upside to JKM-HH spreads.",
       "scores": {
-        "sweet_spot": -0.10293044525865844,
-        "spread": 0.6849386995811083,
-        "spread_ttf": 0.3837022949202963,
-        "spread_jkm": 0.9512833500131522,
+        "sweet_spot": -0.10293033915888217,
+        "spread": 0.6849392120670729,
+        "spread_ttf": 0.38370250202699313,
+        "spread_jkm": 0.9512840828769508,
         "value": -0.0728666495343781,
         "growth": -0.11175045364601145,
-        "reset": -0.9785404979268219,
+        "reset": -0.978540479913905,
         "room_to_run": null,
         "setup": null,
         "quality": 0.2580291952831639
       },
       "betas": {
-        "jkm_hh_beta": 0.03445183795775542,
-        "jkm_hh_t": 0.9845382171956314,
-        "ttf_hh_beta": 0.03362961156053262,
-        "ttf_hh_t": 0.8022476649779446,
-        "brent_beta": 0.25565335121577953,
+        "jkm_hh_beta": 0.03445183795775534,
+        "jkm_hh_t": 0.9845382171956293,
+        "ttf_hh_beta": 0.03362961156053255,
+        "ttf_hh_t": 0.8022476649779429,
+        "brent_beta": 0.2556533512157796,
         "r_squared": 0.23013116037962966,
         "reg_scatter": {
           "x": [
@@ -8636,7 +8636,7 @@
         "mar_run": 0.1927449743374956,
         "apr_sell": -0.06797421358001765,
         "ytd": null,
-        "rsi_14": 50.8760480196818
+        "rsi_14": 50.876048019681804
       },
       "crowding": {
         "si_pct_float": null,
@@ -8654,24 +8654,24 @@
       "bucket": "small/levered",
       "what_it_does": "Flex LNG: modern TFDE/X-DF LNG carrier fleet; direct shipping rate exposure to tonne-mile demand and JKM/TTF arbitrage flows.",
       "scores": {
-        "sweet_spot": -0.1153338133298828,
-        "spread": -0.5672377231811772,
-        "spread_ttf": -0.38177487749569616,
-        "spread_jkm": -0.7238046702429888,
+        "sweet_spot": -0.11533372455102714,
+        "spread": -0.5672372176168008,
+        "spread_ttf": -0.38177507260841104,
+        "spread_jkm": -0.7238034409816593,
         "value": -0.16925176525128718,
         "growth": -0.8639416238800499,
-        "reset": 1.1083879282887437,
+        "reset": 1.1083878666186457,
         "room_to_run": null,
         "setup": null,
         "quality": -0.06682642367078534
       },
       "betas": {
-        "jkm_hh_beta": -0.031737835811814205,
-        "jkm_hh_t": -0.9019206344194993,
-        "ttf_hh_beta": 0.0012490761138069777,
-        "ttf_hh_t": 0.02963100248064445,
-        "brent_beta": 0.15950999488257422,
-        "r_squared": 0.07549015583378815,
+        "jkm_hh_beta": -0.03173771551604369,
+        "jkm_hh_t": -0.90191714548522,
+        "ttf_hh_beta": 0.0012489754025339275,
+        "ttf_hh_t": 0.029628611061730245,
+        "brent_beta": 0.15951005340256097,
+        "r_squared": 0.07549012377840814,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -9058,9 +9058,9 @@
       },
       "returns": {
         "mar_run": 0.07018781266619101,
-        "apr_sell": 0.057337950721982445,
+        "apr_sell": 0.05733788020453168,
         "ytd": null,
-        "rsi_14": 43.88422694866192
+        "rsi_14": 43.884226948686965
       },
       "crowding": {
         "si_pct_float": null,
@@ -9078,23 +9078,23 @@
       "bucket": "core",
       "what_it_does": "ONEOK: NGL/gas midstream; more levered and less clean than TRGP/ET for this specific thesis.",
       "scores": {
-        "sweet_spot": -0.19271165808951082,
-        "spread": 0.4872181993853615,
-        "spread_ttf": 0.2424594518367865,
-        "spread_jkm": 0.707157356977735,
+        "sweet_spot": -0.19271157427193933,
+        "spread": 0.48721860809875767,
+        "spread_ttf": 0.24245961816335498,
+        "spread_jkm": 0.707157945363903,
         "value": -0.3402623422396252,
         "growth": -0.161896531661614,
-        "reset": -0.7784864448118638,
+        "reset": -0.7784864344374026,
         "room_to_run": null,
         "setup": null,
         "quality": -1.7538745997987704
       },
       "betas": {
-        "jkm_hh_beta": 0.02707289573014837,
-        "jkm_hh_t": 0.9178971608814687,
-        "ttf_hh_beta": 0.02334939899455211,
-        "ttf_hh_t": 0.6608478022084379,
-        "brent_beta": 0.24302585605823476,
+        "jkm_hh_beta": 0.027072895730148268,
+        "jkm_hh_t": 0.9178971608814652,
+        "ttf_hh_beta": 0.023349398994552042,
+        "ttf_hh_t": 0.6608478022084358,
+        "brent_beta": 0.24302585605823482,
         "r_squared": 0.25972318217900914,
         "reg_scatter": {
           "x": [
@@ -9502,22 +9502,22 @@
       "bucket": "small/levered",
       "what_it_does": "DT Midstream: gas pipes/storage with Haynesville/Gulf Coast exposure; smaller midstream compounder.",
       "scores": {
-        "sweet_spot": -0.30689060368117244,
-        "spread": -0.66051180665996,
-        "spread_ttf": -0.8257694488453677,
-        "spread_jkm": -0.4616067510092693,
+        "sweet_spot": -0.30689063740373057,
+        "spread": -0.6605119617078677,
+        "spread_ttf": -0.8257695909415886,
+        "spread_jkm": -0.461606854316218,
         "value": -0.6188511090116053,
         "growth": 0.20584137378613815,
-        "reset": -0.15150592201463228,
+        "reset": -0.15150593557951542,
         "room_to_run": null,
         "setup": null,
         "quality": -0.08411129692686116
       },
       "betas": {
-        "jkm_hh_beta": 0.015089270547935784,
-        "jkm_hh_t": 0.48678096625648276,
-        "ttf_hh_beta": -0.05004088170268378,
-        "ttf_hh_t": -1.3475867239943935,
+        "jkm_hh_beta": 0.015089270547935789,
+        "jkm_hh_t": 0.4867809662564829,
+        "ttf_hh_beta": -0.05004088170268382,
+        "ttf_hh_t": -1.3475867239943944,
         "brent_beta": 0.0971662065560488,
         "r_squared": 0.024694152241182765,
         "reg_scatter": {
@@ -9905,10 +9905,10 @@
         "from_1y_hi": -0.15765297747727292
       },
       "returns": {
-        "mar_run": -0.035974697505606223,
+        "mar_run": -0.035974804387867265,
         "apr_sell": 0.005826587108955339,
         "ytd": null,
-        "rsi_14": 58.434728351878384
+        "rsi_14": 58.43472835187891
       },
       "crowding": {
         "si_pct_float": null,
@@ -9926,24 +9926,24 @@
       "bucket": "small/levered",
       "what_it_does": "MPLX: large midstream MLP; Permian/Marcellus gathering, stable distributions, lower spread beta.",
       "scores": {
-        "sweet_spot": -0.4310829094723423,
-        "spread": -0.5450037415111971,
-        "spread_ttf": -0.5935781648025626,
-        "spread_jkm": -0.46866605033294245,
+        "sweet_spot": -0.4310830005972901,
+        "spread": -0.545004225447555,
+        "spread_ttf": -0.593578569588987,
+        "spread_jkm": -0.4686665419045027,
         "value": -0.4644001175051702,
         "growth": 0.3344567775854151,
-        "reset": -1.2482674071781739,
+        "reset": -1.2482673788665555,
         "room_to_run": null,
         "setup": null,
         "quality": 0.16009658975995344
       },
       "betas": {
-        "jkm_hh_beta": -0.007715414248206087,
-        "jkm_hh_t": -0.35442295795854806,
-        "ttf_hh_beta": 0.02781953458419542,
-        "ttf_hh_t": 1.0667898740517334,
-        "brent_beta": 0.014461184316253036,
-        "r_squared": 0.017057696966461866,
+        "jkm_hh_beta": -0.007715413281053385,
+        "jkm_hh_t": -0.3544228781671982,
+        "ttf_hh_beta": 0.027819465707209834,
+        "ttf_hh_t": 1.0667871263995299,
+        "brent_beta": 0.014461237984112356,
+        "r_squared": 0.01705765981508267,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -10329,10 +10329,10 @@
         "from_1y_hi": -0.02019516972771196
       },
       "returns": {
-        "mar_run": -0.01707815589278039,
-        "apr_sell": -0.010371861521824344,
+        "mar_run": -0.017078087472600312,
+        "apr_sell": -0.010371933881797801,
         "ytd": null,
-        "rsi_14": 53.244854290885584
+        "rsi_14": 53.24485429019591
       },
       "crowding": {
         "si_pct_float": null,
@@ -10350,24 +10350,24 @@
       "bucket": "core",
       "what_it_does": "Kinder Morgan: giant gas pipeline tollbooth; GCX/Permian Highway/Tennessee Gas/Trident LNG feedgas exposure.",
       "scores": {
-        "sweet_spot": -0.540952600450794,
-        "spread": -0.24823187921859718,
-        "spread_ttf": -0.40655874781286616,
-        "spread_jkm": -0.07725972466408453,
+        "sweet_spot": -0.5409527669837473,
+        "spread": -0.2482327395891073,
+        "spread_ttf": -0.40655921830033676,
+        "spread_jkm": -0.07726090974477988,
         "value": -0.5750530579935761,
         "growth": -0.3615522126496613,
-        "reset": -1.2323993233953474,
+        "reset": -1.2323992956896035,
         "room_to_run": null,
         "setup": null,
         "quality": -1.1409113191834939
       },
       "betas": {
-        "jkm_hh_beta": 0.011531639132714568,
-        "jkm_hh_t": 0.40763420026685104,
-        "ttf_hh_beta": 0.004052800080261189,
-        "ttf_hh_t": 0.11959173850913109,
-        "brent_beta": 0.10569789837940545,
-        "r_squared": 0.06121482617121732,
+        "jkm_hh_beta": 0.011531585159148866,
+        "jkm_hh_t": 0.40763226886909804,
+        "ttf_hh_beta": 0.004052734525365897,
+        "ttf_hh_t": 0.11958979720040623,
+        "brent_beta": 0.10569795967686893,
+        "r_squared": 0.06121479576642319,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -10754,9 +10754,9 @@
       },
       "returns": {
         "mar_run": 0.0041309852000601666,
-        "apr_sell": -0.03467155482249906,
+        "apr_sell": -0.03467161030590438,
         "ytd": null,
-        "rsi_14": 55.91597640378729
+        "rsi_14": 55.91597641100908
       },
       "crowding": {
         "si_pct_float": null,
@@ -10774,24 +10774,24 @@
       "bucket": "core",
       "what_it_does": "Williams: Transco gas pipe owner; LNG/feedgas and Southeast power-demand tollbooth.",
       "scores": {
-        "sweet_spot": -0.6949374819831481,
-        "spread": -0.5174374282778539,
-        "spread_ttf": -0.5632775404482055,
-        "spread_jkm": -0.4452383155323,
+        "sweet_spot": -0.6949373389843779,
+        "spread": -0.5174367280483438,
+        "spread_ttf": -0.5632774950677892,
+        "spread_jkm": -0.44523695163246124,
         "value": -1.4483935670280987,
         "growth": 0.10879942651520355,
-        "reset": -0.8934590576109417,
+        "reset": -0.8934590428466009,
         "room_to_run": null,
         "setup": null,
         "quality": -0.4973444215456994
       },
       "betas": {
-        "jkm_hh_beta": -0.002026145374596203,
-        "jkm_hh_t": -0.05728716273631619,
-        "ttf_hh_beta": -0.01476919832595067,
-        "ttf_hh_t": -0.3485860963789761,
-        "brent_beta": 0.11319355963721262,
-        "r_squared": 0.03262549017077876,
+        "jkm_hh_beta": -0.0020260570413959383,
+        "jkm_hh_t": -0.05728466514697684,
+        "ttf_hh_beta": -0.014769187400055925,
+        "ttf_hh_t": -0.34858583814102884,
+        "brent_beta": 0.11319348688317268,
+        "r_squared": 0.03262545752876378,
         "reg_scatter": {
           "x": [
             0.0281,
@@ -11002,7 +11002,7 @@
             0.02201,
             -0.01914,
             -0.00462,
-            0.01225,
+            0.01226,
             -0.02714,
             -0.02581,
             -0.01667,
@@ -11177,10 +11177,10 @@
         "from_1y_hi": -0.06466352366109174
       },
       "returns": {
-        "mar_run": -0.028203391646190124,
-        "apr_sell": 0.004872491238668841,
+        "mar_run": -0.028203291546253784,
+        "apr_sell": 0.004872600344492328,
         "ytd": null,
-        "rsi_14": 54.179655045113044
+        "rsi_14": 54.17965504539814
       },
       "crowding": {
         "si_pct_float": null,
